@@ -3,6 +3,7 @@
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 List<Student> danhSach = new List<Student>();
 bool tiepTuc = true;
+//cập nhật
 while (tiepTuc)
 {
     Console.WriteLine("===== QUAN LY SINH VIEN =====");
